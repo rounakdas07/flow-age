@@ -1,0 +1,27 @@
+Registry records pulled: 107
+Ranked rows kept: 40
+Removed or consolidated (first applicable reason):
+  Flow diversion or a named Pipeline device is not explicit in the title: 57
+  No brain or carotid aneurysm wording in conditions: 9
+  Zero, missing enrolment or withdrawn: 1
+
+All searches used the US National Library of Medicine registry. Terms can miss synonyms. Each NCT identifier counts once. The query returns live records that may change after this extract.
+Ranking: Lower stated maximum age first, unstated limits last. Ties favour actual counts, then larger studies and trial ID.
+Method: The search covered intracranial aneurysm records. Conditions had to name an aneurysm and a cerebral, intracranial, brain, carotid or neurovascular term. The title had to name flow diversion, a flow diverter or a Pipeline embolisation or Flex device. This avoids counting a comparator mentioned only in an intervention list. Withdrawn studies and missing or zero enrolment were excluded.
+Limits: These are protocol limits. They do not tell us the ages of enrolled patients, anatomy, risk or suitability for treatment. An unstated ceiling does not imply that older adults enrolled. The age of 80 is a comparison point, not a clinical threshold. Enrolment counts are for the whole study.
+
+10 random ranked rows, without replacement. Python seed 161226.
+Rank | Trial | Flow diversion study | Maximum age | Minimum age | Enrolment | Count type | Status | Lead sponsor | Source URL
+15 | NCT04799964 | Efficacy and Safety of the Flow Diverter (Tonbridge) for Endovascular Treatment of Intracranial Aneurysms | 80 | 18 Years | 187 | actual | completed | Ton-Bridge Medical Tech. Co., Ltd | https://clinicaltrials.gov/study/NCT04799964
+40 | NCT03161769 | MAXimizing Flow Diversion Effect On the Treatment of Large Intracranial Aneurysms With Embolization Devices | Unstated | 18 Years | 30 | estimated | unknown | University Health Network, Toronto | https://clinicaltrials.gov/study/NCT03161769
+31 | NCT05646108 | Tubridge Flow Diverter Study For Intracranial Aneurysms | Unstated | Unstated | 5000 | estimated | unknown | MicroPort NeuroTech Co., Ltd. | https://clinicaltrials.gov/study/NCT05646108
+3 | NCT01762137 | LARGE Aneurysm Randomized Trial: Flow Diversion Versus Traditional Endovascular Coiling Therapy | 75 | 21 Years | 23 | actual | terminated | Medical University of South Carolina | https://clinicaltrials.gov/study/NCT01762137
+18 | NCT07821957 | A Multicenter Prospective Study of New Flow Diverter Stent on the Treatment of Intracranial Aneurysms in China | 80 | 22 Years | 280 | estimated | recruiting | Beijing Tiantan Hospital | https://clinicaltrials.gov/study/NCT07821957
+30 | NCT02354300 | Transcranial Doppler Ultrasound Monitoring During Flow-Diverter Embolization | Unstated | 18 Years | 2 | actual | completed | University of Florida | https://clinicaltrials.gov/study/NCT02354300
+20 | NCT06416657 | General Anesthesia vs Local Anesthesia for Endovascular Treatment in Patients With Unruptured Intracranial Aneurysm Using Flow Diverter | 80 | 18 Years | 188 | estimated | recruiting | Ming Lv | https://clinicaltrials.gov/study/NCT06416657
+22 | NCT07205302 | Safety and Efficacy of the Flow Diverter in the Treatment of Intracranial Non-saccular Aneurysm | 80 | 18 Years | 168 | estimated | not yet recruiting | RenJi Hospital | https://clinicaltrials.gov/study/NCT07205302
+26 | NCT02281721 | Surpass Flow Diverter for Intracranial Aneurysms: SURMOUNT Registry Data Collection | Unstated | Unstated | 150 | actual | terminated | Stryker Neurovascular | https://clinicaltrials.gov/study/NCT02281721
+38 | NCT06201598 | Prospective, Single-Arm, Multicenter Study to Evaluate the Effectiveness and Safety of Endovascular Treatment in Patients With Cerebral Aneurysms Using P64 and P48 Flow-Diverter Stents | Unstated | 18 Years | 100 | estimated | unknown | Hospital Universitario Central de Asturias | https://clinicaltrials.gov/study/NCT06201598
+
+Sources
+ClinicalTrials.gov structured records https://clinicaltrials.gov/api/v2/studies?query.term=%22flow+diverter%22+OR+%22flow+diversion%22+OR+%22flow-diverting%22+OR+%22pipeline+embolization%22&countTotal=true&pageSize=1000&fields=NCTId%2CBriefTitle%2CCondition%2CInterventionName%2CInterventionType%2CStudyType%2CPhase%2COverallStatus%2CLeadSponsorName%2CStartDate%2CEnrollmentCount%2CEnrollmentType%2CPrimaryCompletionDate%2CPrimaryCompletionDateType%2CResultsFirstPostDate%2CPrimaryOutcomeMeasure%2CPrimaryOutcomeTimeFrame%2CSecondaryOutcomeMeasure%2CSecondaryOutcomeTimeFrame%2CMinimumAge%2CMaximumAge%2CSex%2CLocationCountry%2CStudyFirstPostDate&query.cond=Intracranial+Aneurysm
